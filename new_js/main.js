@@ -121,7 +121,7 @@ let capNhatNhanVien = () => {
   // Cập nhật lại data xuống localStorage sau khi chỉnh sửa
   var dataJson = JSON.stringify(arrDSNV);
   localStorage.setItem("DSNV", dataJson);
-  
+
   renderNhanVien(arrDSNV);
   $("#myModal").modal("hide");
 };
